@@ -2,6 +2,8 @@
 
 ![speech-habit-lens — speech analysis with three-layer ESAS × Claude](docs/images/hero.png)
 
+**実際の解析結果と、見つかった話し方の癖の例は紹介ページに: [kenimoto.dev/ja/products/speech-habit-lens/](https://kenimoto.dev/ja/products/speech-habit-lens/?utm_source=github&utm_medium=readme&utm_campaign=speech-habit-lens)**
+
 > 1分間スピーチの癖を、AmiVoice ESAS（感情20パラメータ）× Claude の三層解析で可視化する CLI + Streamlit UI
 
 **Status:** v0.2（Zennfes Spring 2026 提出版）｜ **License:** MIT
